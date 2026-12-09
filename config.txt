@@ -1,0 +1,15 @@
+<VirtualHost *:80>
+    ServerName porto-ai.web.id
+    ServerAlias www.porto-ai.web.id
+
+    DocumentRoot /var/www/html/server
+
+    <Directory /var/www/html/server>
+        Options FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+    ErrorLog ${APACHE_LOG_DIR}/porto-ai-error.log
+    CustomLog ${APACHE_LOG_DIR}/porto-ai-access.log combined
+</VirtualHost>
