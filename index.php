@@ -9,7 +9,7 @@ require __DIR__ . '/includes/header.php';
         <section class="hero-section">
             <div class="container hero-grid">
                 <div>
-                    <span class="eyebrow-label">Pengembangan Web dan sistem</span>
+                    <span class="eyebrow-label">Pengembangan Web dan Aplikasi</span>
                     <h1>Solusi digital yang rapi, cepat diakses, dan siap dipakai tim Anda.</h1>
                     <p class="hero-lead">
                         MyBrand membantu bisnis menyusun situs web dan sistem informasi dengan struktur kode yang jelas, tampilan mudah dibaca di semua layar, serta proses pemeliharaan yang ringan.
