@@ -27,7 +27,7 @@
                 root.removeAttribute('data-theme');
             }
             try {
-                localStorage.setItem('mybrand_theme', nextDark ? 'dark' : 'light');
+                localStorage.setItem('myserver_theme', nextDark ? 'dark' : 'light');
             } catch (e) {}
             syncThemeButton();
         });

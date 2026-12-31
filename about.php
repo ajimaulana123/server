@@ -1,7 +1,7 @@
 <?php
-$pageTitle = 'Tentang Kami | MyBrand';
+$pageTitle = 'Tentang Kami | MyServer';
 $activePage = 'about';
-$metaDescription = 'Informasi profil, prinsip kerja, dan ruang lingkup layanan MyBrand.';
+$metaDescription = 'Informasi profil, prinsip kerja, dan ruang lingkup layanan MyServer.';
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -9,7 +9,7 @@ require __DIR__ . '/includes/header.php';
         <section class="page-header">
             <div class="container">
                 <span class="eyebrow-label">Profil Singkat</span>
-                <h1>Tentang MyBrand</h1>
+                <h1>Tentang MyServer</h1>
                 <p>
                     Halaman ini merangkum pendekatan kerja dan dasar penyusunan layanan digital yang kami tawarkan.
                 </p>
