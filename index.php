@@ -1,7 +1,7 @@
 <?php
-$pageTitle = 'Beranda | MyBrand';
+$pageTitle = 'Beranda | MyServer';
 $activePage = 'home';
-$metaDescription = 'Halaman utama MyBrand: struktur layanan digital yang terukur, aman, dan mudah dirawat.';
+$metaDescription = 'Halaman utama MyServer: struktur layanan digital yang terukur, aman, dan mudah dirawat.';
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -12,7 +12,7 @@ require __DIR__ . '/includes/header.php';
                     <span class="eyebrow-label">Pengembangan Web dan Sistem</span>
                     <h1>Solusi digital yang rapi, cepat diakses, dan siap dipakai tim Anda.</h1>
                     <p class="hero-lead">
-                        MyBrand membantu bisnis menyusun situs web dan sistem informasi dengan struktur kode yang jelas, tampilan mudah dibaca di semua layar, serta proses pemeliharaan yang ringan.
+                        MyServer membantu bisnis menyusun situs web dan sistem informasi dengan struktur kode yang jelas, tampilan mudah dibaca di semua layar, serta proses pemeliharaan yang ringan.
                     </p>
                     <div class="action-group">
                         <a href="contact.php" class="btn btn-primary">Konsultasi Proyek</a>

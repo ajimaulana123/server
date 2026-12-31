@@ -70,9 +70,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-$pageTitle = 'Kontak | MyBrand';
+$pageTitle = 'Kontak | MyServer';
 $activePage = 'contact';
-$metaDescription = 'Hubungi MyBrand melalui informasi kontak langsung atau formulir pesan.';
+$metaDescription = 'Hubungi MyServer melalui informasi kontak langsung atau formulir pesan.';
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -99,7 +99,7 @@ require __DIR__ . '/includes/header.php';
                         <ul class="contact-info-list">
                             <li>
                                 <span class="contact-info-label">Email Resmi</span>
-                                <a href="mailto:halo@mybrand.example" class="contact-info-value">halo@mybrand.example</a>
+                                <a href="mailto:halo@myserver.example" class="contact-info-value">halo@myserver.example</a>
                             </li>
                             <li>
                                 <span class="contact-info-label">Telepon / WhatsApp</span>

@@ -1,7 +1,7 @@
 <?php
-$pageTitle = $pageTitle ?? 'MyBrand';
+$pageTitle = $pageTitle ?? 'MyServer';
 $activePage = $activePage ?? 'home';
-$metaDescription = $metaDescription ?? 'Profil layanan dan informasi kontak MyBrand.';
+$metaDescription = $metaDescription ?? 'Profil layanan dan informasi kontak MyServer.';
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -13,7 +13,7 @@ $metaDescription = $metaDescription ?? 'Profil layanan dan informasi kontak MyBr
     <script>
         (function () {
             try {
-                var saved = localStorage.getItem('mybrand_theme');
+                var saved = localStorage.getItem('myserver_theme');
                 if (saved === 'dark') {
                     document.documentElement.setAttribute('data-theme', 'dark');
                 }
@@ -30,7 +30,7 @@ $metaDescription = $metaDescription ?? 'Profil layanan dan informasi kontak MyBr
         <div class="container nav-bar">
             <a href="index.php" class="brand-mark">
                 <span class="brand-square" aria-hidden="true"></span>
-                <span>MyBrand</span>
+                <span>MyServer</span>
             </a>
 
             <div class="nav-controls">
